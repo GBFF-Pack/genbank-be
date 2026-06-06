@@ -1,3 +1,14 @@
-.venv
 .idea
 __pycache__/
+.venv/
+venv/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+*.log
+.DS_Store
+*.egg-info/
+dist/
+build/
