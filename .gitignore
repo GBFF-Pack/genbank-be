@@ -1,5 +1,12 @@
 .idea
 __pycache__/
+
+# Real env files may hold API keys -- keep them out of git. The template
+# (.env.example) is intentionally exempted so the required variables stay
+# documented and discoverable.
+.env
+.env.*
+!.env.example
 .venv/
 venv/
 *.pyc
