@@ -110,7 +110,7 @@ class LocationPart(BaseModel):
     location_atom_kind: str = Field(description="`Range` (5..10), `Single` (7), `Between` (5^6) or `Within` (5.9).")
     location_group_kind: str = Field(description="`Single`, or `Join` / `Order` when the part belongs to a group.")
     strand_type: str = Field(description="`Original` or `Complementary`.")
-    strand_qual: str = Field(description="`Complete`, `Partial5` (<), `Partial3` (>) or `Partial` (both).")
+    strand_qual: str = Field(description="`Complete`, `PartialStart` (<), `PartialEnd` (>) or `Partial` (both).")
     remote: Optional[str] = Field(default=None, description="Accession.version when the part lies in another record.")
 
 
