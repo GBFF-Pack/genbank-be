@@ -9,7 +9,7 @@ in-memory cache, and serves feature sequences as FASTA.
 ```bash
 python -m venv .venv
 source .venv/bin/activate
-pip install -r requirements.txt      # builds ../gbff-toolbox (needs Rust: https://rustup.rs)
+pip install -r requirements.txt    
 cp .env.example .env.local           # then adjust the values
 uvicorn app.main:app --reload
 ```
@@ -57,3 +57,6 @@ has a `location_string` in GenBank syntax, e.g. `complement(join(1..10,20..30))`
 
 The cache lives in the process, so run a single worker
 (`uvicorn ... --workers 1`); a second worker would not see the first one's records.
+
+## License
+[MIT License](LICENSE.md).

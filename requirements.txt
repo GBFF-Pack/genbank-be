@@ -4,9 +4,4 @@ uvicorn[standard]>=0.30
 python-multipart>=0.0.9
 pydantic>=2.7
 python-dotenv>=1.0
-
-# The parser library, built from the sibling gbff-toolbox folder
-# (a Rust extension: needs a Rust toolchain, https://rustup.rs).
-# Path is relative to where you run pip, i.e. run it from genbank-be/.
-# Alternatively install a prebuilt wheel with ./install_wheel.sh.
-../gbff-toolbox
+gbff-toolbox>=0.1.0
