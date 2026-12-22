@@ -1,5 +1,7 @@
 # genbank-be
 
+[![DOI](https://zenodo.org/badge/github/1141427026.svg)](https://doi.org/10.5281/zenodo.25538948)
+
 FastAPI backend of GBFF Toolbox. It parses one GenBank record (uploaded as a
 file or pasted as text) with the `gbff-toolbox` library, keeps it in an
 in-memory cache, and serves feature sequences as FASTA.
