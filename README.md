@@ -14,8 +14,6 @@ cp .env.example .env.local           # then adjust the values
 uvicorn app.main:app --reload
 ```
 
-`requirements.txt` builds the library from the sibling `gbff-toolbox` folder, so run pip from this folder. 
-
 ## Tests
 
 ```bash
