@@ -217,7 +217,7 @@ OPENAPI_TAGS = [
 
 app = FastAPI(
     title="GBFF Toolbox API",
-    version="1.0.0",
+    version="0.1.0",
     description=API_DESCRIPTION,
     openapi_tags=OPENAPI_TAGS,
     lifespan=lifespan,
